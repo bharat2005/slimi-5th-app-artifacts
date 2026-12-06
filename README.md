@@ -1,19 +1,14 @@
-# ADR 007: Modular monolith instead of microservices
+# ADR 001: Subdomains decompositioin
 
-Status: Accepted (2026-05-14)
+Status: Accepted (2026-07-12)
 
 ## Context
-We are a team of three shipping an MVP. Load is low and there is no
-independent-scaling need yet. Microservices would add deployment,
-network and data-consistency cost we can't afford right now.
+decomposed all defiined user jouneys into subdomains for small scope to focus at a time. as subdomains, bounded context, moudles/services maps 1:1:1 in genral case, i would be able to fouces on only certain part at a time, wihout caring about other
 
 ## Decision
-We build a single deployable, split internally into modules by
-bounded context (Ordering, Billing, Shipping), each behind a public
-front door. No service is extracted until a concrete need appears.
+divied into 2 core, 1 sup, 3 gen subdomains, now i will desgin global erd for interdep moudle definatioins, along with deeepening each moudles edr before impl
 
 ## Consequences
-+ One deploy, one database, easy local dev and testing.
-+ Boundaries are in place, so extraction later is cheap.
-- Everything scales together; a heavy module can't scale alone yet.
-- We must enforce module boundaries in CI or the mud returns.
++ focus on one part at a time, so dont feel overwhelmed
++ established pattern as per DDD
+- not sure if its the best possible workflow, but will learn from mistakes if wrong.
