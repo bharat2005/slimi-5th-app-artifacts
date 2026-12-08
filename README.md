@@ -28,3 +28,18 @@ impl uj by uj
 ## Consequences
 + working mini app
 + help asumption based cross moudle impl
+
+# ADR 003: Start Desgining & Implementation (Sub-App)
+
+Status: Accepted (2026-07-12)
+
+## Context
+fucking confused!!!!!!!!!! struggling with whole arch and designing all subdoamins at once, always been working with firebase, ui driven impl toy apps, zero idea about designing u[frnt fluff
+
+## Decision
+just consider core domains (one at a time) as mini-app and start desgining and imple it only, foget rest, might cause conflicts system wide later, refine later, now this is the only best productive aprch
+
+## Consequences
++ more progress
++ less stuggle
+- system wide issues
