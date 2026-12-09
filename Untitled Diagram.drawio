@@ -1,11 +1,44 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="AWFnvaTu_iGOxpnJdHsP">
-    <mxGraphModel dx="1741" dy="1019" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="622" dy="364" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="YLkneqrzRojROE8kRXNj-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Identity context" vertex="1">
-          <mxGeometry height="60" width="120" x="211" y="231" as="geometry" />
+        <mxCell id="YLkneqrzRojROE8kRXNj-11" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-9" parent="YLkneqrzRojROE8kRXNj-11" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-10" parent="YLkneqrzRojROE8kRXNj-11" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=5;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Identity Context&lt;/h1&gt;&lt;div&gt;User biometrics and constraints&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="112" x="8" y="2.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-13" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="223" y="202.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-14" parent="YLkneqrzRojROE8kRXNj-13" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-15" parent="YLkneqrzRojROE8kRXNj-13" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=5;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Planning Context&lt;/h1&gt;&lt;div&gt;goal and plans, planned days, meals, food&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="112" x="8" y="2.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-16" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="336" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-17" parent="YLkneqrzRojROE8kRXNj-16" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-18" parent="YLkneqrzRojROE8kRXNj-16" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=5;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Tracking Context&lt;/h1&gt;&lt;div&gt;daily meals, body, exercise logging&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="112" x="8" y="2.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-19" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="441" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-20" parent="YLkneqrzRojROE8kRXNj-19" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YLkneqrzRojROE8kRXNj-21" parent="YLkneqrzRojROE8kRXNj-19" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=5;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Recommendation Context&lt;/h1&gt;&lt;div&gt;recommendation, feedback, daily rollouts&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="112" x="8" y="2.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
